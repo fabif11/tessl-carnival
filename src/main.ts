@@ -1,5 +1,6 @@
 import './style.css';
 import { applyTheme, bestScore, type CarnivalGame } from './carnival';
+import { bestScoreText } from './best-score';
 import { registry } from './games';
 import { startMidway } from './midway/midway';
 import type { BoothSlot } from './midway/world';
@@ -11,8 +12,7 @@ const app = document.querySelector<HTMLElement>('#app')!;
 let stop: (() => void) | undefined;
 
 function bestText(game: CarnivalGame): string {
-  const best = bestScore(game.id);
-  return best === undefined ? 'No scores yet' : `Best: ${best}`;
+  return bestScoreText(bestScore(game.id));
 }
 
 function renderMidway() {
