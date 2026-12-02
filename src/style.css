@@ -272,3 +272,78 @@ kbd {
   cursor: crosshair;
   touch-action: none;
 }
+
+.passport-link {
+  display: block;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid color-mix(in srgb, var(--color-muted) 40%, transparent);
+  color: var(--color-accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.passport-link:hover,
+.passport-link:focus-visible {
+  text-decoration: underline;
+}
+
+.passport h2 {
+  margin: 24px 0 8px;
+  color: var(--color-muted);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.passport ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.passport li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 12px 16px;
+  border: 2px solid var(--color-muted);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.passport li.earned,
+.passport li.played {
+  border-color: var(--color-accent);
+}
+
+.passport .name {
+  font-weight: bold;
+}
+
+.passport .status {
+  color: var(--color-muted);
+}
+
+.passport .earned .status,
+.passport .played .status {
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+.passport .description {
+  flex-basis: 100%;
+  color: var(--color-muted);
+}
+
+.passport .best:empty {
+  display: none;
+}
+
+.passport .play {
+  margin-left: auto;
+  padding: 4px 16px;
+}
