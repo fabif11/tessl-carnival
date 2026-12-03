@@ -20,10 +20,6 @@ function renderMidway() {
   app.innerHTML = `
     <section class="midway">
       <canvas class="midway-map" aria-label="The carnival midway. Walk up to a booth to play its game."></canvas>
-      <p class="midway-help">
-        <kbd>WASD</kbd> or <kbd>arrows</kbd> to walk, or click where you want to go.
-        <kbd>E</kbd> to play.
-      </p>
       <p class="midway-credit">
         Built with
         <a href="https://tessl.io/?utm_source=carnival&amp;utm_medium=midway-credit&amp;utm_campaign=tessl-carnival" target="_blank" rel="noopener">Tessl</a>
@@ -43,11 +39,17 @@ function renderMidway() {
         <h2>Booths</h2>
         <ul></ul>
       </nav>
-      <div class="booth-card" aria-live="polite" hidden>
-        <h2></h2>
-        <p class="description"></p>
-        <p class="best"></p>
-        <a class="play">Play</a>
+      <div class="midway-dock">
+        <p class="midway-help">
+          <kbd>WASD</kbd> or <kbd>arrows</kbd> to walk<span class="midway-click">, or click where you want to go</span>.
+          <kbd>E</kbd> to enter a booth once you reach one that's open.
+        </p>
+        <div class="booth-card" aria-live="polite" hidden>
+          <h2></h2>
+          <p class="description"></p>
+          <p class="best"></p>
+          <a class="play">Play</a>
+        </div>
       </div>
     </section>`;
 
